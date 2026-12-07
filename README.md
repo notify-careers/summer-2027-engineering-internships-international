@@ -4,17 +4,18 @@
 
 Summer 2027 mechanical, electrical and aerospace engineering internships outside the US (Canada, UK, Europe, Asia).
 
-**92 open roles outside the US.** Last updated: 2026-11-30. Every Apply link goes to the employer's own posting. Most roles: United Kingdom (24), Canada (14), Spain (10), China (8), Taiwan (6), Singapore (4).
+**110 open roles outside the US.** Last updated: 2026-12-07. Every Apply link goes to the employer's own posting. Most roles: United Kingdom (28), Canada (24), Spain (10), China (8), Taiwan (6), Italy (4).
 
-<!-- rows: 92 -->
-<!-- digest: acb374525fd31623 -->
+<!-- rows: 110 -->
+<!-- digest: dff891f9a8988a03 -->
 <!-- expires:  -->
 
-## Browse 92 roles by category
+## Browse 110 roles by category
 
-- [Mechanical & Aerospace Engineering](#mechanical--aerospace-engineering) (87)
-- [Electrical & Hardware Engineering](#electrical--hardware-engineering) (4)
-- [Civil Engineering & Architecture](#civil-engineering--architecture) (1)
+- [Mechanical & Aerospace Engineering](#mechanical--aerospace-engineering) (95)
+- [Electrical & Hardware Engineering](#electrical--hardware-engineering) (6)
+- [Civil Engineering & Architecture](#civil-engineering--architecture) (5)
+- [Research & Lab](#research--lab) (4)
 
 Newest roles first. Date Posted = when the employer posted the role.
 
@@ -22,16 +23,26 @@ Newest roles first. Date Posted = when the employer posted the role.
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **General Motors** | 2027 Summer Co-op Environmental Engineering Co-op – Oshawa Assembly Plant MFG | Oshawa, Canada | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Oshawa-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---Oshawa-Assembly-Plant-MFG_JR-202625229) | Dec 4 |
+| ↳ | 2027 Summer Co-op Environmental Engineering Co-op - St. Catharines Propulsion Plant MFG | St. Catharines, Canada | [Apply](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/St-Catharines-Ontario-Canada/XMLNAME-2027-Summer-Co-op-Environmental-Engineering-Co-op---St-Catharines-Propulsion-Plant-MFG_JR-202625233) | Dec 4 |
+| **Bosch** | Internship 2027 (International), Engineering in Manufacturing, Power Solutions (HmjP/PJM1) | ตำบล ปลวกแดง, Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000165159099) | Dec 3 |
+| **Trimble** | Production Summer Intern | Richmond Hill · Vaughan, Canada | [Apply](https://trimble.wd1.myworkdayjobs.com/TrimbleCareers/job/Canada---Richmond-Hill-Ontario-Applanix/Production-Summer-Intern_R58185) | Dec 3 |
+| **Blue Robotics** | Mechanical Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/7630c8c4-2dd7-4ff0-ad16-677db3ed7bd0) | Dec 2 |
+| ↳ | Electronics Design Co-op (Summer 2027) | Victoria, Canada | [Apply](https://ats.rippling.com/blue-robotics/jobs/6662d2ac-7854-4ace-8a0a-0175d8042c9c) | Dec 2 |
+| **Bosch** | Internship 2027, Engineering in Manufacturing (Connector Assembly), Power Solutions (HmjP/MOE1.2) | Rayong Province, Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000164947509) | Dec 2 |
+| **Stantec** | Materials Testing Co-op Student - Summer 2027 - 6 Months | Winnipeg, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009117) | Dec 2 |
+| **BP** | Summer Internship - Mechanical Engineer - bpTT | Port of Spain, Trinidad and Tobago | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Mechanical-Engineer---bpTT_RQ118669) | Dec 1 |
+| **Fugro** | Production Engineer - Industrial Placement 2027 | Falmouth, United Kingdom | [Apply](https://fugro.wd3.myworkdayjobs.com/Careers/job/Falmouth-UK/Production-Engineer---Industrial-Placement-2027_R0032560) | Dec 1 |
+| **GlobalFoundries** | Advanced Manufacturing Engineering Intern (May-Dec 2027) | Singapore, Singapore | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--May-Dec-2027-_JR-2603839) | Dec 1 |
 | **Airbus** | #MAIR2027 Stress Methods Internship | Getafe, Spain | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-Internship_JR10457308) | Nov 30 |
 | ↳ | #MAIR2027 Stress Methods F&DT Internship | Getafe, Spain | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-F-DT-Internship_JR10460780) | Nov 30 |
-| **Bosch** | Internship 2027 (International), Engineering in Manufacturing, Power Solutions (HmjP/PJM1) | ตำบล ปลวกแดง, Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000163965739) | Nov 26 |
 | **TTM Technologies** | Facilities Maintenance Intern - Summer 2027 | Toronto, Canada | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/Toronto-Canada/Facilities-Maintenance-Intern---Summer-2027_R19326) | Nov 26 |
-| **AMD** | 2027 Term 2 Internship – Wafer Sort/Final Test Thermal Mechanical hardware development Engineer | Singapore, Singapore | [Apply](https://globalcampus-amd.icims.com/jobs/103678/job) | Nov 25 |
 | **Airbus** | #MAIR 2026-2027 - Engineering A350 Getafe Plant | Getafe, Spain | [Apply](https://ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/XMLNAME--MAIR-2026-2027---Engineering-A350-Getafe-Plant_JR10459078) | Nov 23 |
 | **Google** | Thermal Engineering Intern, PhD, Summer 2027 | Taipei, Taiwan | [Apply](https://www.google.com/about/careers/applications/jobs/results/119242841661547206) | Nov 23 |
+| **PhysicsX** | Simulation Engineer Intern – Design for Manufacture - Summer 2027 | Greater London, United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044392101) | Nov 23 |
+| ↳ | Simulation Engineer Intern – CFD - Summer 2027 | Greater London, United Kingdom | [Apply](https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043633101) | Nov 20 |
 | **Georgian Partners Growth** | Physical AI & Robotics Intern (2027) | Toronto, Canada | [Apply](https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228) | Nov 19 |
 | **WSP** | 2027 Degree Apprenticeship (Engineering) | <details><summary>15 locations, United Kingdom (remote)</summary>Newcastle upon Tyne<br>Birmingham<br>Belfast City District<br>Exeter<br>Stockton-on-Tees<br>Greater London<br>Stratford-on-Avon<br>Shrewsbury<br>West Kirby<br>Cardiff<br>Truro<br>Glasgow<br>Derby<br>Basingstoke and Deane<br>Manchester</details> | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/99326) | Nov 18 |
-| **GlobalFoundries** | Advanced Manufacturing Engineering Intern (May-Dec 2027) | Singapore, Singapore | [Apply](https://globalfoundries.wd1.myworkdayjobs.com/External/job/SGP---Woodlands/Advanced-Manufacturing-Engineering-Intern--May-Dec-2027-_JR-2603750) | Nov 17 |
 | **Stantec** | CAD Co-op Student - Water - Summer 2027 | Winnipeg, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008892) | Nov 16 |
 | **Thermo Fisher Scientific** | Manufacturing Engineer - Summer Intern (3 month FTC) | Paisley, United Kingdom | [Apply](https://thermofisher.wd5.myworkdayjobs.com/thermofishercareers/job/paisley-united-kingdom/manufacturing-engineer---summer-intern--3-month-ftc-_r-01374097) | Nov 16 |
 | **GE Aerospace** | GE Aerospace Engineering Apprenticeship, Wales, 2027 intake | Cardiff, United Kingdom | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/cardiff/ge-aerospace-engineering-apprenticeship--wales--2027-intake_r5043161) | Nov 15 |
@@ -41,8 +52,8 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Bombardier** | Intern, Plant Engineering Maintenance (Summer 2027) | Mississauga, Canada | [Apply](https://jobs.bombardier.com/job/Mississauga-Intern%2C-Plant-Engineering-Maintenance-%28Summer-2027%29-ON-L5S-1W1/1456236433/) | Nov 10 |
 | ↳ | Intern, Plant Engineering Projects (Summer 2027) | Mississauga, Canada | [Apply](https://jobs.bombardier.com/job/Mississauga-Intern%2C-Plant-Engineering-Projects-%28Summer-2027%29-ON-L5S-1W1/1456237333/) | Nov 10 |
 | **Bosch** | Industrial Engineering Internship 2027 (AmaP/BPS) | Pluak Daeng District, Thailand | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000161018189) | Nov 10 |
-| **GE Aerospace** | Test Technician Apprenticeship, Cheltenham 2027 intake | Cheltenham, United Kingdom | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/cheltenham/test-technician-apprenticeship--cheltenham-2027-intake_r5041748-1) | Nov 10 |
 | **Rolls-Royce** | Applications Engineer – Summer Intern | Herceg Novi, Montenegro | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/intern_graduate/job/novi/applications-engineer---summer-intern_jr6163105) | Nov 10 |
+| **GE Aerospace** | Test Technician Apprenticeship, Cheltenham 2027 intake | Cheltenham, United Kingdom | [Apply](https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/cheltenham/test-technician-apprenticeship--cheltenham-2027-intake_r5041748-1) | Nov 9 |
 | **ICF** | 2027 Summer Intern, Energy Efficiency | Ottawa, Canada (remote) | [Apply](https://icf.wd5.myworkdayjobs.com/icfexternal_career_site/job/ottawa-on/xmlname-2027-summer-intern--energy-efficiency_r2603780) | Nov 9 |
 | **Moog Inc.** | Undergraduate Engineering Internships 2027 | Tewkesbury, United Kingdom | [Apply](https://moog.wd5.myworkdayjobs.com/moog_external_career_site/job/tewkesbury-gbr/undergraduate-engineering-internships-2027_r-26-21228) | Nov 9 |
 | **Rolls-Royce** | Field Failure Analysis – Summer Intern | Crawley, United Kingdom | [Apply](https://rollsroyce.wd3.myworkdayjobs.com/intern_graduate/job/field-failure-analysis---summer-intern_jr6163027) | Nov 9 |
@@ -50,7 +61,6 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Amazon** | OEM Engineering Technician Apprentice - Dublin Locations 2027 | Dublin, Ireland | [Apply](https://www.amazon.jobs/en/jobs/10598717) | Nov 6 |
 | **TTM Technologies** | Process Engineering Intern - Dry Process - Summer 2027 | Toronto, Canada | [Apply](https://ttmtech.wd5.myworkdayjobs.com/jobs/job/toronto-canada/process-engineering-intern---dry-process---summer-2027_r18930) | Nov 5 |
 | **Airbus** | #XPLORER 2027 Industrial Means Maintenance - Jigs Eng. | Santa María, Ecuador | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/el-puerto-sta-maria/xmlname--xplorer-2027-industrial-means-maintenance---jigs-eng_jr10455704) | Nov 4 |
-| **Bosch** | Undergraduate Placement Year 2027 – Manufacturing Engineering Intern | Chesterfield, United Kingdom | [Apply](https://jobs.smartrecruiters.com/BoschGroup/744000159609659) | Nov 4 |
 | **Google** | Mechanical Engineer Intern, PhD, Summer 2027 | Taipei, Taiwan | [Apply](https://www.google.com/about/careers/applications/jobs/results/98194553416098502) | Nov 4 |
 | **Procter & Gamble** | P&G 2027 Summer Internship – Urlati Plant | Urlați, Romania | [Apply](https://pg.wd5.myworkdayjobs.com/1000/job/urlati-plant/p-g-2027-summer-internship---urlati-plant_r000161259) | Nov 4 |
 | **Google** | Silicon Manufacturing Intern, 2027 | Taipei, Taiwan | [Apply](https://www.google.com/about/careers/applications/jobs/results/102906012280726214) | Nov 3 |
@@ -66,8 +76,9 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **Airbus** | ATR- Internship 2027 - Avionics System Interface Assistant | Cluj-Napoca, Romania | [Apply](https://ag.wd3.myworkdayjobs.com/airbus/job/toulouse-area/atr--internship-2027---ia-assistant-for-avionics-systems-designer_jr10450466) | Oct 16 |
 | **NVIDIA** | Applied Research Intern, Robotics - 2027 | Shanghai, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/applied-research-intern--robotics---2027_jr2027628) | Oct 13 |
 | ↳ | Planning and Control Adaptation Intern, Autonomous Driving - 2027 | Shanghai · Beijing, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-beijing/planning-and-control-adaptation-intern--autonomous-driving---2027_jr2027182) | Oct 13 |
-| **Dow** | Talent Pool for Campus Internship 2027 – Manufacturing & Engineering | <details><summary>9 locations</summary>Mozzanica, Italy<br>Correggio, Italy<br>Terneuzen, Netherlands<br>Lauterbourg, France<br>Landskrona, Sweden<br>Seneffe, Belgium<br>Erstein, France<br>Zwijndrecht, Netherlands<br>Villers-Saint-Paul, France</details> | [Apply](https://dow.wd1.myworkdayjobs.com/externalcareers/job/terneuzen-nld/talent-pool-for-campus-internship-2027---manufacturing---engineering_r2069018) | Oct 12 |
+| **Baker Hughes** | Intern - Generative AI - 2027 (M/F/D) | Florence, Italy | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/bakerhughes/job/it-fi-florence-via-felice-matteucci-2/intern---generative-ai---2027--m-f-d-_r170543) | Oct 12 |
 | **NVIDIA** | Robotics Software Intern, Humanoid Robotics - 2027 | Shanghai, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/robotics-software-intern--humanoid-robotics---2027_jr2026758) | Oct 12 |
+| **Dow** | Talent Pool for Campus Internship 2027 – Manufacturing & Engineering | <details><summary>9 locations</summary>Mozzanica, Italy<br>Correggio, Italy<br>Terneuzen, Netherlands<br>Lauterbourg, France<br>Landskrona, Sweden<br>Seneffe, Belgium<br>Erstein, France<br>Zwijndrecht, Netherlands<br>Villers-Saint-Paul, France</details> | [Apply](https://dow.wd1.myworkdayjobs.com/externalcareers/job/terneuzen-nld/talent-pool-for-campus-internship-2027---manufacturing---engineering_r2069018) | Oct 11 |
 | **ASM International** | \[2027 Internship\] South Korea | Hwaseong-si, South Korea | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5001147101) | Oct 9 |
 | ↳ | \[2027 Internship\] Singapore | Singapore, Singapore | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5001146101) | Oct 9 |
 | ↳ | \[2027 Internship\] Taiwan | Hsinchu, Taiwan | [Apply](https://www.asm.com/open-vacancies/?gh_jid=5001150101) | Oct 9 |
@@ -106,24 +117,37 @@ Newest roles first. Date Posted = when the employer posted the role.
 | **NVIDIA** | Humanoid Robot Learning Intern, Isaac Loco-Manipulation - 2027 | Shanghai, China | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/china-shanghai/humanoid-robot-learning-intern--isaac-loco-manipulation---2027_jr2025542) | Sep 15 |
 | **AtkinsRéalis** | Summer Internship 2027 | Hong Kong, China (remote) | [Apply](https://slihrms.wd3.myworkdayjobs.com/careers/job/hkkowloon_harbour-city/summer-internship-2027_r-164309) | Sep 14 |
 | **NVIDIA** | VLSI Physical Design CAD Intern - Summer 2027 | Hsinchu, Taiwan | [Apply](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/taiwan-hsinchu/vlsi-physical-design-cad-intern---summer-2027_jr2025048) | Sep 14 |
-| **Rocket Lab** | Mechanical Engineering Intern Summer 2027 | Abidjan, Côte d'Ivoire | [Apply](https://job-boards.greenhouse.io/rocketlab/jobs/7991769003) | Sep 11 |
 | **Qualcomm** | Interim Engineering Intern\_2027\_HW | Hyderabad · Bengaluru, India | [Apply](https://careers.qualcomm.com/careers/job/446719784824) | Sep 9 |
-| **Freudenberg Group** | Apprentice as a Rubber Technologist (f/m/d) 2027 | Görwihl, Germany | [Apply](https://freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/grwihl/apprentice-as-a-rubber-technologist--f-m-d--2027_r_00106852) | Sep 3 |
 
 ## Electrical & Hardware Engineering
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
-| **AMD** | Summer 2027 Hardware Engineering Intern | Belfast, United Kingdom | [Apply](https://globalcampus-amd.icims.com/jobs/102333/job) | Nov 26 |
+| **Stantec** | Electrical Engineering Student - Buildings (Summer 2027) - 12-16 Month Term | Calgary, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1007930) | Dec 4 |
+| **BP** | Summer Internship - Instrumentation, Controls & Electrical Engineer - bpTT | Port of Spain, Trinidad and Tobago | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Instrumentation--Controls---Electrical-Engineer---bpTT_RQ118671) | Dec 1 |
 | **Silicon Labs** | Summer Internship, Module Hardware 2027 | Espoo, Finland | [Apply](https://silabs.wd1.myworkdayjobs.com/SiliconLabsCareers/job/Espoo/Summer-Internship--Module-Hardware-2027_21196-1) | Nov 23 |
 | **lowRISC CIC** | Summer internship – Digital Design Engineer | Cambridge, United Kingdom | [Apply](https://lowrisc.applytojob.com/apply/YDXpDtU0O2) | Oct 27 |
 | **Anduril** | 2027 Early Career Electrical Engineer | Dublin, Ireland | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5272501007?gh_jid=5272501007) | Oct 22 |
+| **Rivian and Volkswagen Group Technologies** | Electromechanical Design Engineering Intern (May - December 2027) | Vancouver, Canada | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/d7645387-e536-453b-9b15-61f071a8135b) | Oct 22 |
 
 ## Civil Engineering & Architecture
 
 | Company | Role | Location | Apply | Date Posted |
 |---|---|---|---|---|
+| **Stantec** | Civil Engineering Technologies or Construction Management Interns - Summer 2027 | Regina · Saskatoon, Canada | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009110) | Dec 3 |
+| **BP** | Summer Internship - Civil Engineering - bpTT | Port of Spain, Trinidad and Tobago | [Apply](https://bpinternational.wd3.myworkdayjobs.com/bpEarlyCareers/job/Trinidad-and-Tobago---Port-Of-Spain/Summer-Internship---Civil-Engineering---bpTT_RQ118670) | Dec 1 |
 | **Kiewit** | Geotechnical Engineering Intern - Kiewit Infrastructure Engineers - Summer 2027 - Oakville, ON | Oakville, Canada | [Apply](https://kiewitcareers.kiewit.com/job/Oakville-Geotechnical-Engineering-Intern-Kiewit-Infrastructure-Engineers-Summer-2027-Oakville%2C-ON-ON/1432643700/) | Nov 19 |
+| **Stantec** | Geotechnical Engineering Co-op Student / Intern (Summer 2027) 4-18 Month Term | <details><summary>4 locations, Canada</summary>Calgary<br>Greater Sudbury<br>Markham<br>Vancouver</details> | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1008405) | Oct 20 |
+| **Langan Engineering & Environmental Services** | Intern/Co-op – Site/Civil Engineering (Summer 2027) | Greater London, United Kingdom | [Apply](https://job-boards.greenhouse.io/langanengineeringandenvironmentalservicesllc/jobs/4415400009) | Oct 5 |
+
+## Research & Lab
+
+| Company | Role | Location | Apply | Date Posted |
+|---|---|---|---|---|
+| **NVIDIA** | Research Scientist Intern - 2027 | Zurich, Switzerland | [Apply](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742) | Dec 2 |
+| **Spotify** | 2027 Summer Internship, Research Scientist - PhD, Personalization (Stockholm) | Stockholm, Sweden | [Apply](https://jobs.lever.co/spotify/2fa4af32-a782-4a77-b510-206ccf12f8b1) | Nov 30 |
+| ↳ | 2027 Summer Internship, Research Scientist - PhD, Personalization (London) | Greater London, United Kingdom | [Apply](https://jobs.lever.co/spotify/e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304) | Nov 30 |
+| ↳ | 2027 Summer Internship, Research Scientist - PhD, Content Platform (London) | Greater London, United Kingdom | [Apply](https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f) | Nov 30 |
 
 ## How this list works
 
